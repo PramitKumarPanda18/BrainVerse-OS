@@ -1,0 +1,18 @@
+.landing{
+    min-height: 100vh;
+    padding-top: 80px;
+
+    background:
+        radial-gradient(circle at top left,#7c3aed30,transparent 35%),
+        radial-gradient(circle at bottom right,#06b6d430,transparent 40%),
+        var(--bg-primary);
+
+    overflow-x: hidden;
+}
+
+.landing-content{
+    min-height:calc(100vh - 80px);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}

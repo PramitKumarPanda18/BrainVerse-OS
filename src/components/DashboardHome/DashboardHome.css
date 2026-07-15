@@ -1,0 +1,183 @@
+.dashboard-home{
+
+    width:100%;
+
+}
+
+.dashboard-heading{
+
+    margin-bottom:2.5rem;
+
+}
+
+.dashboard-heading h1{
+
+    font-size:2.2rem;
+
+    margin-bottom:.5rem;
+
+}
+
+.dashboard-heading p{
+
+    color:var(--text-secondary);
+
+}
+
+.dashboard-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:1.5rem;
+
+    margin-bottom:3rem;
+
+}
+
+.dashboard-item{
+
+    padding:2rem;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    text-align:center;
+
+    transition:.3s;
+
+}
+
+.dashboard-icon{
+
+    width:60px;
+
+    height:60px;
+
+    margin:auto;
+
+    margin-bottom:1rem;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:15px;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary-color),
+        var(--secondary-color)
+    );
+
+    color:white;
+
+    font-size:1.5rem;
+
+}
+
+.dashboard-item h2{
+
+    margin-bottom:.5rem;
+
+}
+
+.dashboard-item p{
+
+    color:var(--text-secondary);
+
+}
+
+.dashboard-section{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:2rem;
+
+}
+
+.recent-activity,
+
+.quick-actions{
+
+    padding:2rem;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.recent-activity h2,
+
+.quick-actions h2{
+
+    margin-bottom:1.5rem;
+
+}
+
+.recent-activity ul{
+
+    list-style:none;
+
+}
+
+.recent-activity li{
+
+    margin-bottom:1rem;
+
+    color:var(--text-secondary);
+
+}
+
+.quick-actions{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:1rem;
+
+}
+
+.quick-actions button{
+
+    padding:1rem;
+
+    border:2px solid transparent;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary-color),
+        var(--secondary-color)
+    );
+
+    color:white;
+
+    transition:border-color .3s ease;
+
+}
+
+.quick-actions button:hover{
+
+    border-color:white;
+
+}   

@@ -1,0 +1,85 @@
+:root {
+
+  /* =========================
+      COLORS
+  ========================= */
+
+  --primary-color: #6366F1;
+  --primary-hover: #4F46E5;
+
+  --secondary-color: #14B8A6;
+  --secondary-hover: #0D9488;
+
+  --accent-color: #F59E0B;
+  --success-color: #22C55E;
+  --warning-color: #F97316;
+  --danger-color: #EF4444;
+
+  /* =========================
+      BACKGROUNDS
+  ========================= */
+
+  --bg-primary: #0F172A;
+  --bg-secondary: #1E293B;
+  --bg-card: #273549;
+  --bg-hover: #334155;
+
+  /* =========================
+      TEXT
+  ========================= */
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+
+  /* =========================
+      BORDER
+  ========================= */
+
+  --border-color: #334155;
+
+  /* =========================
+      SHADOWS
+  ========================= */
+
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.15);
+
+  --shadow-md: 0 6px 18px rgba(0,0,0,0.25);
+
+  --shadow-lg: 0 12px 32px rgba(0,0,0,0.35);
+
+  /* =========================
+      BORDER RADIUS
+  ========================= */
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+
+  /* =========================
+      SPACING
+  ========================= */
+
+  --space-xs: .25rem;
+  --space-sm: .5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+
+  /* =========================
+      TRANSITIONS
+  ========================= */
+
+  --transition-fast: .2s ease;
+  --transition-normal: .3s ease;
+  --transition-slow: .5s ease;
+
+  /* =========================
+      MAX WIDTH
+  ========================= */
+
+  --container-width: 1280px;
+
+}

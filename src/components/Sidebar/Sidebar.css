@@ -1,0 +1,63 @@
+.sidebar{
+
+    width:260px;
+
+    min-height:100vh;
+
+    background:rgba(255,255,255,.06);
+
+    backdrop-filter:blur(20px);
+
+    border-right:1px solid rgba(255,255,255,.08);
+
+    padding:2rem 1rem;
+
+}
+
+.logo{
+
+    text-align:center;
+
+    color:var(--primary-color);
+
+    margin-bottom:3rem;
+
+}
+
+.menu{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:1rem;
+
+    padding:1rem;
+
+    margin-bottom:1rem;
+
+    border-radius:14px;
+
+    color:var(--text-secondary);
+
+    transition:.3s;
+
+}
+
+.menu:hover{
+
+    background:rgba(124,58,237,.12);
+
+}
+
+.active{
+
+    background:linear-gradient(
+        135deg,
+        var(--primary-color),
+        var(--secondary-color)
+    );
+
+    color:white;
+
+}
