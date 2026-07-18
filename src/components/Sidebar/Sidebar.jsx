@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import "./Sidebar.css";
 
+
 import {
   FaHome,
   FaStickyNote,
@@ -14,7 +15,7 @@ import {
 const menuItems = [
   { id: 1, title: "Home", icon: <FaHome />, path: "/dashboard" },
   { id: 2, title: "Notes", icon: <FaStickyNote />, path: "/notes" },
-  { id: 3, title: "AI Chat", icon: <FaRobot />, path: "/chat" },
+  { id: 3, title: "AI Chat", icon: <FaRobot />, path: "/ai-chat" },
   { id: 4, title: "Calendar", icon: <FaCalendarAlt />, path: "/calendar" },
   { id: 5, title: "Tasks", icon: <FaTasks />, path: "/tasks" },
   { id: 6, title: "Settings", icon: <FaCog />, path: "/settings" },
